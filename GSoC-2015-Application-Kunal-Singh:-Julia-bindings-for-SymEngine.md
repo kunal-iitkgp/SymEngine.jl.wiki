@@ -30,8 +30,8 @@ I have started learning (along with implementations) Julia one month back. It's 
 Here is a list of all the merged and unmerged pull requests:     
 * **(Closed)** Added C wrappers for sec(), cosec() and cot() [#841](https://github.com/symengine/symengine/pull/841).Already someone was working on wrapping trignometric functions which I didn't notice.     
 * **(Merged)** `Added C wrappers for ntheory.cpp along with their testcases`[#852](https://github.com/symengine/symengine/pull/852).   
-* **(Open)**  `Fixing type depreciation `[#10](https://github.com/symengine/SymEngine.jl/pull/10) in reference to the issue [#9](https://github.com/symengine/SymEngine.jl/issues/9) in `SymEngine.jl`    
-* **(Open)**  `Fixing issues in the CI` [#10](https://github.com/symengine/SymEngine.jl/pull/12). This PR resolves the compiler issue that was occurring wen running `.travis.yml` on linux.  
+* **(WIP)**  `Fixing type depreciation `[#10](https://github.com/symengine/SymEngine.jl/pull/10) in reference to the issue [#9](https://github.com/symengine/SymEngine.jl/issues/9) in `SymEngine.jl`    
+* **(WIP)**  `Fixing issues in the CI` [#10](https://github.com/symengine/SymEngine.jl/pull/12). This PR resolves the compiler issue that was occurring wen running `.travis.yml` on linux.  
 
 ###Issues Reported
 * `Warnings on executing Pkg.test("SymEngine")` [#9](https://github.com/symengine/SymEngine.jl/issues/9) in `SymEngine.jl`  
